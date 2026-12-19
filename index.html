@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Hussnain Shahbaz | Strayer University | CIS373 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <title>Hussnain Shahbaz | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="cis373.css">
+
+
+</head>
+
+<body id="top">
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <strong>HUSSNAIN SHAHBAZ</strong>
+
+        <div>
+            <a href="#top">Top</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#parks">Parks</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HOME / MASTHEAD -->
+
+    <header class="masthead">
+
+        <img class="masthead-avatar" src="Avatar.png" alt="Hussnain Shahbaz portfolio avatar">
+
+        <h1 class="masthead-heading">Hussnain Shahbaz</h1>
+
+        <p class="masthead-subheading">
+            Personal Portfolio | Strayer University Student
+        </p>
+
+    </header>
+
+    <!-- WEEK 4: PORTFOLIO SECTION -->
+
+    <section id="portfolio">
+
+        <h2>My Portfolio</h2>
+
+        <p>My web development projects and learning activities.</p>
+
+        <div class="portfolio-grid">
+
+            <button class="portfolio-item" type="button" onclick="openModal('modal1')">
+                <img src="Images/Web_Design.jpg" alt="Web Design Project">
+                <h3>Web Design</h3>
+            </button>
+
+            <button class="portfolio-item" type="button" onclick="openModal('modal2')">
+                <img src="Images/html-css.jpg" alt="HTML and CSS Project">
+                <h3>HTML and CSS</h3>
+            </button>
+
+            <button class="portfolio-item" type="button" onclick="openModal('modal3')">
+                <img src="Images/responsive-design.jpg" alt="Responsive Design Project">
+                <h3>Responsive Design</h3>
+            </button>
+
+            <button class="portfolio-item" type="button" onclick="openModal('modal4')">
+                <img src="Images/web-development.jpg" alt="Web Development Project">
+                <h3>Web Development</h3>
+            </button>
+
+            <button class="portfolio-item" type="button" onclick="openModal('modal5')">
+                <img src="Images/learning.jpg" alt="My Learning Journey">
+                <h3>My Learning Journey</h3>
+            </button>
+
+            <button class="portfolio-item" type="button" onclick="openModal('modal6')">
+                <img src="Images/academic-projects.jpg" alt="Academic Projects">
+                <h3>Academic Projects</h3>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- WEEK 4: PORTFOLIO POPUPS -->
+
+    <div class="portfolio-modal" id="modal1" role="dialog" aria-modal="true" aria-labelledby="modal1-title">
+        <div class="modal-content">
+            <button class="modal-close" type="button" aria-label="Close popup"
+                onclick="closeModal('modal1')">&times;</button>
+            <h2 id="modal1-title">Web Design</h2>
+            <img src="Images/Web_Design.jpg" alt="Web Design Project">
+            <p>
+                This project showcases my interest in web design
+                and creating attractive, user-friendly websites.
+                I am learning how to organize webpage content and
+                create professional website layouts.
+
+                This image is intended for academic purposes
+                under the Internet fair use policy.
+            </p>
+        </div>
+    </div>
+
+    <div class="portfolio-modal" id="modal2" role="dialog" aria-modal="true" aria-labelledby="modal2-title">
+        <div class="modal-content">
+            <button class="modal-close" type="button" aria-label="Close popup"
+                onclick="closeModal('modal2')">&times;</button>
+            <h2 id="modal2-title">HTML and CSS</h2>
+            <img src="Images/html-css.jpg" alt="HTML and CSS Project">
+            <p>
+                This project demonstrates my learning of HTML
+                and CSS. HTML provides the structure of a webpage,
+                while CSS improves its appearance, layout, colors,
+                and design.
+
+                This image is intended for academic purposes
+                under the Internet fair use policy.
+            </p>
+        </div>
+    </div>
+
+    <div class="portfolio-modal" id="modal3" role="dialog" aria-modal="true" aria-labelledby="modal3-title">
+        <div class="modal-content">
+            <button class="modal-close" type="button" aria-label="Close popup"
+                onclick="closeModal('modal3')">&times;</button>
+            <h2 id="modal3-title">Responsive Design</h2>
+            <img src="Images/responsive-design.jpg" alt="Responsive Design Project">
+            <p>
+                This project focuses on responsive web design.
+                Responsive websites adjust their layouts to work
+                properly on desktop computers, tablets, and mobile
+                devices. My goal is to create websites that provide
+                a good experience on every screen size.
+
+                This image is intended for academic purposes
+                under the Internet fair use policy.
+            </p>
+        </div>
+    </div>
+
+    <div class="portfolio-modal" id="modal4" role="dialog" aria-modal="true" aria-labelledby="modal4-title">
+        <div class="modal-content">
+            <button class="modal-close" type="button" aria-label="Close popup"
+                onclick="closeModal('modal4')">&times;</button>
+            <h2 id="modal4-title">Web Development</h2>
+            <img src="Images/web-development.jpg" alt="Web Development Project">
+            <p>
+                This project represents my practice in web
+                development. I am improving my skills in webpage
+                structure, styling, navigation, and website
+                functionality. These activities help me understand
+                the fundamentals of building websites.
+
+                This image is intended for academic purposes
+                under the Internet fair use policy.
+            </p>
+        </div>
+    </div>
+
+    <div class="portfolio-modal" id="modal5" role="dialog" aria-modal="true" aria-labelledby="modal5-title">
+        <div class="modal-content">
+            <button class="modal-close" type="button" aria-label="Close popup"
+                onclick="closeModal('modal5')">&times;</button>
+            <h2 id="modal5-title">My Learning Journey</h2>
+            <img src="Images/learning.jpg" alt="My Learning Journey">
+            <p>
+                This project highlights my learning journey as a
+                Strayer University student. I continue to develop
+                my technical knowledge and improve my understanding
+                of website design and development through academic
+                activities and practice.
+
+                This image is intended for academic purposes
+                under the Internet fair use policy.
+            </p>
+        </div>
+    </div>
+
+    <div class="portfolio-modal" id="modal6" role="dialog" aria-modal="true" aria-labelledby="modal6-title">
+        <div class="modal-content">
+            <button class="modal-close" type="button" aria-label="Close popup"
+                onclick="closeModal('modal6')">&times;</button>
+            <h2 id="modal6-title">Academic Projects</h2>
+            <img src="Images/academic-projects.jpg" alt="Academic Projects">
+            <p>
+                This project showcases the academic projects
+                and practical activities I have completed during
+                my studies. Each activity helps me gain experience,
+                strengthen my problem-solving abilities, and build
+                confidence in web development.
+
+                This image is intended for academic purposes
+                under the Internet fair use policy.
+            </p>
+        </div>
+    </div>
+
+    <!-- CURRENT LAB: PARKS SECTION WITH EXTERNAL LINKS -->
+
+    <section class="parks" id="parks">
+
+        <h2>Parks</h2>
+
+        <div class="icon-divider">
+            ★
+        </div>
+
+        <!-- PART 1: CONTAINER AND UNORDERED LIST -->
+
+        <div class="parks-links-container">
+
+            <ul class="parks-links">
+
+                <!-- PART 2: EXTERNAL HYPERLINK 1 -->
+
+                <li>
+                    <a href="https://www.nps.gov/" target="_blank" rel="noopener noreferrer">
+                        National Park Service
+                    </a>
+                </li>
+
+                <!-- EXTERNAL HYPERLINK 2 -->
+
+                <li>
+                    <a href="https://www.nps.gov/yell/" target="_blank" rel="noopener noreferrer">
+                        Yellowstone National Park
+                    </a>
+                </li>
+
+                <!-- EXTERNAL HYPERLINK 3 -->
+
+                <li>
+                    <a href="https://www.nps.gov/yose/" target="_blank" rel="noopener noreferrer">
+                        Yosemite National Park
+                    </a>
+                </li>
+
+                <!-- EXTERNAL HYPERLINK 4 -->
+
+                <li>
+                    <a href="https://www.nps.gov/grca/" target="_blank" rel="noopener noreferrer">
+                        Grand Canyon National Park
+                    </a>
+                </li>
+                <center>
+                    <video width="320" height="240" controls>
+                        <source src="./assets/vedio/movie.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </center>
+                <div style="text-align: center; margin: 20px;">
+                    <audio controls>
+                        <source src="./assets/audio/horse.ogv" type="audio/mpeg">
+                        Your browser does not support the audio tag.
+                    </audio>
+                </div>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-columns">
+
+            <p>
+                I am Hussnain Shahbaz, a student at Strayer
+                University. I am developing my web design skills
+                by learning HTML, CSS, and the fundamentals of
+                creating attractive, user-friendly websites.
+            </p>
+
+            <p>
+                My portfolio highlights my learning activities
+                and web development projects. My goal is to build
+                responsive websites with clear navigation,
+                organized content, and professional visual designs.
+            </p>
+
+        </div>
+
+        <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">
+            Learn More
+        </a>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <p>
+            Thank you for visiting my personal portfolio.
+        </p>
+
+        <form action="mailto:instructor@strayer.edu?subject=Request%20for%20Information" method="post"
+            enctype="text/plain" novalidate>
+
+
+
+            <!-- Areas of Interest: Checkboxes -->
+
+            <!-- Visitor Status -->
+            <div class="form-group">
+
+                <h5>Please indicate your park visitor status:</h5>
+
+                <div class="option-list visitor-options">
+
+                    <div class="option">
+                        <input type="radio" id="new_visitor" name="visitor_type" value="first">
+                        <label for="new_visitor">First-time visitor</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" id="repeat_visitor" name="visitor_type" value="repeat">
+                        <label for="repeat_visitor">Repeat visitor</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" id="local_visitor" name="visitor_type" value="local">
+                        <label for="local_visitor">Local resident</label>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Areas of Interest -->
+            <div class="form-group">
+
+                <h5>Please indicate your main area(s) of interest:</h5>
+
+                <div class="option-list interest-options">
+
+                    <div class="option">
+                        <input type="checkbox" id="tour_car" name="interest[]" value="Touring by car">
+                        <label for="tour_car">Touring by car</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="checkbox" id="tour_rv" name="interest[]" value="Touring by RV">
+                        <label for="tour_rv">Touring by RV</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="checkbox" id="tour_bus" name="interest[]" value="Touring by tour bus">
+                        <label for="tour_bus">Touring by tour bus</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="checkbox" id="hiking" name="interest[]" value="Hiking">
+                        <label for="hiking">Hiking</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="checkbox" id="camping" name="interest[]" value="Camping">
+                        <label for="camping">Camping</label>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Park Selection: Dropdown -->
+            <div class="form-group">
+
+                <h5>Please select a park:</h5>
+
+                <label for="park_of_interest">Park:</label>
+
+                <select name="park_of_interest" id="park_of_interest">
+
+                    <option value="">Select Park</option>
+                    <option value="Arches">Arches</option>
+                    <option value="Bryce Canyon">Bryce Canyon</option>
+                    <option value="Glacier">Glacier</option>
+                    <option value="Grand Canyon">Grand Canyon</option>
+                    <option value="Grand Teton">Grand Teton</option>
+                    <option value="Rocky Mountain">Rocky Mountain</option>
+                    <option value="Sequoia">Sequoia</option>
+                    <option value="Yellowstone">Yellowstone</option>
+                    <option value="Yosemite">Yosemite</option>
+                    <option value="Zion">Zion</option>
+                    <option value="Other">Other (enter name)</option>
+
+                </select>
+
+                <input type="text" id="other_park" name="other_park" aria-label="Other park name"
+                    placeholder="Enter park name">
+
+            </div>
+
+            <!-- Existing Contact Fields -->
+            <div class="form-group">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" aria-describedby="name-error">
+                <small class="field-error" id="name-error" aria-live="polite"></small>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" aria-describedby="email-error">
+                <small class="field-error" id="email-error" aria-live="polite"></small>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" aria-describedby="phone-error">
+                <small class="field-error" id="phone-error" aria-live="polite"></small>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" aria-describedby="message-error"></textarea>
+                <small class="field-error" id="message-error" aria-live="polite"></small>
+
+            </div>
+
+            <button type="submit" class="submit-button">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <div>
+        <table class="center">
+            <caption class="caption">National Parks History</caption>
+
+            <tr>
+                <th>National Park</th>
+                <th>Year Established</th>
+            </tr>
+
+            <tr>
+                <td>Arches</td>
+                <td style="text-align: center;">1929</td>
+            </tr>
+
+            <tr>
+                <td>Bryce Canyon</td>
+                <td style="text-align: center;">1923</td>
+            </tr>
+
+            <tr>
+                <td>Glacier</td>
+                <td style="text-align: center;">1910</td>
+            </tr>
+
+            <tr>
+                <td>Grand Canyon</td>
+                <td style="text-align: center;">1919</td>
+            </tr>
+
+            <tr>
+                <td>Grand Teton</td>
+                <td style="text-align: center;">1929</td>
+            </tr>
+
+            <tr>
+                <td>Rocky Mountain</td>
+                <td style="text-align: center;">1915</td>
+            </tr>
+
+            <tr>
+                <td>Sequoia</td>
+                <td style="text-align: center;">1890</td>
+            </tr>
+
+            <tr>
+                <td>Yellowstone</td>
+                <td style="text-align: center;">1872</td>
+            </tr>
+
+            <tr>
+                <td>Yosemite</td>
+                <td style="text-align: center;">1890</td>
+            </tr>
+
+            <tr>
+                <td>Zion</td>
+                <td style="text-align: center;">1909</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <!-- FOOTER -->
+
+
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <!-- Location Section -->
+            <div class="footer-section">
+                <h4>LOCATION</h4>
+                <p>Explore National Parks</p>
+                <p>Discover America's Natural Beauty</p>
+                <p>United States</p>
+            </div>
+
+            <!-- Social Media Section -->
+
+            <!-- Footer Social Icons-->
+
+            <div class="col-lg-4 mb-5 mb-lg-0">
+                <h4 class="text-uppercase mb-4">Around the Web</h4>
+
+                <a class="btn btn-outline-light btn-social mx-1" href="https://www.facebook.com/" target="_blank">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a class="btn btn-outline-light btn-social mx-1" href="https://twitter.com/" target="_blank">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+                <a class="btn btn-outline-light btn-social mx-1" href="https://www.linkedin.com/" target="_blank">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a class="btn btn-outline-light btn-social mx-1" href="https://www.tiktok.com/" target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+
+
+
+            <!-- About Section -->
+            <div class="footer-section">
+                <div class="col-lg-4">
+                    <h4 class="text-uppercase mb-4">About Freelancer</h4>
+                    <p class="lead mb-0">
+                        Freelancer is a free to use, MIT licensed Bootstrap theme created by
+                        <a href="http://startbootstrap.com" style="color: forestgreen;">Start Bootstrap</a>.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Hussnain Shahbaz | CIS373</p>
+        </div>
+    </footer>
+    <script src="cis373.js"></script>
+    <!-- JAVASCRIPT POPUP FUNCTIONS -->
+
+
+
+</body>
+
+</html>
